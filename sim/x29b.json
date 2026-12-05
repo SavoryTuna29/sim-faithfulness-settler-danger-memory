@@ -1,0 +1,110 @@
+{
+ "12d": {
+  "elite_deaths": 13,
+  "hom_deaths": 8,
+  "diff_per_world": [
+   0.0167,
+   [
+    -0.0133,
+    0.0467
+   ]
+  ],
+  "per_settler": [
+   {
+    "health": 0.28,
+    "caution": 0.48,
+    "deaths": 1
+   },
+   {
+    "health": 0.19,
+    "caution": 0.94,
+    "deaths": 2
+   },
+   {
+    "health": 0.2,
+    "caution": 0.21,
+    "deaths": 2
+   },
+   {
+    "health": 0.58,
+    "caution": 1.0,
+    "deaths": 0
+   },
+   {
+    "health": 0.24,
+    "caution": 0.85,
+    "deaths": 2
+   },
+   {
+    "health": 0.57,
+    "caution": 0.42,
+    "deaths": 2
+   },
+   {
+    "health": 0.33,
+    "caution": 0.91,
+    "deaths": 0
+   },
+   {
+    "health": 0.2,
+    "caution": 0.57,
+    "deaths": 3
+   }
+  ],
+  "corr_health_deaths": -0.502
+ },
+ "60d": {
+  "elite_deaths": 58,
+  "hom_deaths": 34,
+  "diff_per_world": [
+   0.08,
+   [
+    0.0133,
+    0.1467
+   ]
+  ],
+  "per_settler": [
+   {
+    "health": 0.28,
+    "caution": 0.48,
+    "deaths": 10
+   },
+   {
+    "health": 0.19,
+    "caution": 0.94,
+    "deaths": 2
+   },
+   {
+    "health": 0.2,
+    "caution": 0.21,
+    "deaths": 15
+   },
+   {
+    "health": 0.58,
+    "caution": 1.0,
+    "deaths": 5
+   },
+   {
+    "health": 0.24,
+    "caution": 0.85,
+    "deaths": 2
+   },
+   {
+    "health": 0.57,
+    "caution": 0.42,
+    "deaths": 7
+   },
+   {
+    "health": 0.33,
+    "caution": 0.91,
+    "deaths": 4
+   },
+   {
+    "health": 0.2,
+    "caution": 0.57,
+    "deaths": 7
+   }
+  ],
+  "corr_health_deaths": -0.123
+ }
+}

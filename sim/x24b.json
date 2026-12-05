@@ -1,0 +1,346 @@
+{
+ "label": "POST HOC",
+ "tuned": {
+  "told": 1.5,
+  "seen": 1.0,
+  "primary": 0.01061,
+  "work": 0.0438,
+  "ok": true
+ },
+ "grid": [
+  {
+   "told": 0.75,
+   "seen": 0.5,
+   "primary": 0.00868,
+   "work": 0.04336,
+   "ok": false
+  },
+  {
+   "told": 0.75,
+   "seen": 1.0,
+   "primary": 0.00893,
+   "work": 0.0433,
+   "ok": false
+  },
+  {
+   "told": 0.75,
+   "seen": 1.5,
+   "primary": 0.00931,
+   "work": 0.04345,
+   "ok": false
+  },
+  {
+   "told": 0.75,
+   "seen": 2.0,
+   "primary": 0.00958,
+   "work": 0.04338,
+   "ok": false
+  },
+  {
+   "told": 0.75,
+   "seen": 1000000000.0,
+   "primary": 0.00948,
+   "work": 0.04332,
+   "ok": false
+  },
+  {
+   "told": 1.0,
+   "seen": 0.5,
+   "primary": 0.01004,
+   "work": 0.0437,
+   "ok": false
+  },
+  {
+   "told": 1.0,
+   "seen": 1.0,
+   "primary": 0.01036,
+   "work": 0.04381,
+   "ok": false
+  },
+  {
+   "told": 1.0,
+   "seen": 1.5,
+   "primary": 0.01083,
+   "work": 0.04351,
+   "ok": true
+  },
+  {
+   "told": 1.0,
+   "seen": 2.0,
+   "primary": 0.01092,
+   "work": 0.04367,
+   "ok": true
+  },
+  {
+   "told": 1.0,
+   "seen": 1000000000.0,
+   "primary": 0.01118,
+   "work": 0.04355,
+   "ok": true
+  },
+  {
+   "told": 1.5,
+   "seen": 0.5,
+   "primary": 0.01002,
+   "work": 0.04355,
+   "ok": false
+  },
+  {
+   "told": 1.5,
+   "seen": 1.0,
+   "primary": 0.01061,
+   "work": 0.0438,
+   "ok": true
+  },
+  {
+   "told": 1.5,
+   "seen": 1.5,
+   "primary": 0.01124,
+   "work": 0.04345,
+   "ok": true
+  },
+  {
+   "told": 1.5,
+   "seen": 2.0,
+   "primary": 0.01134,
+   "work": 0.04337,
+   "ok": true
+  },
+  {
+   "told": 1.5,
+   "seen": 1000000000.0,
+   "primary": 0.01185,
+   "work": 0.0433,
+   "ok": true
+  },
+  {
+   "told": 2.0,
+   "seen": 0.5,
+   "primary": 0.01092,
+   "work": 0.04406,
+   "ok": false
+  },
+  {
+   "told": 2.0,
+   "seen": 1.0,
+   "primary": 0.01161,
+   "work": 0.0439,
+   "ok": true
+  },
+  {
+   "told": 2.0,
+   "seen": 1.5,
+   "primary": 0.01219,
+   "work": 0.0434,
+   "ok": true
+  },
+  {
+   "told": 2.0,
+   "seen": 2.0,
+   "primary": 0.01233,
+   "work": 0.04337,
+   "ok": true
+  },
+  {
+   "told": 2.0,
+   "seen": 1000000000.0,
+   "primary": 0.01321,
+   "work": 0.04349,
+   "ok": true
+  },
+  {
+   "told": 3.0,
+   "seen": 0.5,
+   "primary": 0.01128,
+   "work": 0.04396,
+   "ok": false
+  },
+  {
+   "told": 3.0,
+   "seen": 1.0,
+   "primary": 0.01214,
+   "work": 0.04395,
+   "ok": true
+  },
+  {
+   "told": 3.0,
+   "seen": 1.5,
+   "primary": 0.01331,
+   "work": 0.04368,
+   "ok": true
+  },
+  {
+   "told": 3.0,
+   "seen": 2.0,
+   "primary": 0.01404,
+   "work": 0.04346,
+   "ok": true
+  },
+  {
+   "told": 3.0,
+   "seen": 1000000000.0,
+   "primary": 0.01524,
+   "work": 0.04359,
+   "ok": true
+  },
+  {
+   "told": 1000000000.0,
+   "seen": 0.5,
+   "primary": 0.01129,
+   "work": 0.04398,
+   "ok": false
+  },
+  {
+   "told": 1000000000.0,
+   "seen": 1.0,
+   "primary": 0.01233,
+   "work": 0.0438,
+   "ok": true
+  },
+  {
+   "told": 1000000000.0,
+   "seen": 1.5,
+   "primary": 0.01394,
+   "work": 0.04376,
+   "ok": true
+  },
+  {
+   "told": 1000000000.0,
+   "seen": 2.0,
+   "primary": 0.01479,
+   "work": 0.04352,
+   "ok": true
+  },
+  {
+   "told": 1000000000.0,
+   "seen": 1000000000.0,
+   "primary": 0.01761,
+   "work": 0.04375,
+   "ok": true
+  }
+ ],
+ "test": {
+  "base": {
+   "learned": {
+    "primary": 0.00898,
+    "fa_food": 0.058,
+    "fa_reg": 0.023,
+    "deaths": 0.22666666666666666
+   },
+   "coded_social": {
+    "primary": 0.01039,
+    "fa_food": 0.394,
+    "fa_reg": 0.003,
+    "deaths": 1.3066666666666666,
+    "work": 0.04404,
+    "hungry": 0.16251
+   },
+   "learned_minus_coded_social": {
+    "primary": [
+     -0.00141,
+     [
+      -0.00172,
+      -0.0011
+     ]
+    ],
+    "deaths": [
+     -1.08,
+     [
+      -1.24667,
+      -0.92658
+     ]
+    ],
+    "hungry": [
+     -0.16017,
+     [
+      -0.17088,
+      -0.14953
+     ]
+    ],
+    "work": [
+     -0.0008,
+     [
+      -0.00109,
+      -0.0005
+     ]
+    ],
+    "fa_food": [
+     -0.33584,
+     [
+      -0.34998,
+      -0.32291
+     ]
+    ],
+    "fa_reg": [
+     0.02001,
+     [
+      0.01704,
+      0.02298
+     ]
+    ]
+   },
+   "json_reproduces_x24": true
+  },
+  "harsh": {
+   "learned": {
+    "primary": 0.0092,
+    "fa_food": 0.058,
+    "fa_reg": 0.025,
+    "deaths": 0.23
+   },
+   "coded_social": {
+    "primary": 0.01045,
+    "fa_food": 0.407,
+    "fa_reg": 0.003,
+    "deaths": 1.3533333333333333,
+    "work": 0.04384,
+    "hungry": 0.17689
+   },
+   "learned_minus_coded_social": {
+    "primary": [
+     -0.00125,
+     [
+      -0.00158,
+      -0.00089
+     ]
+    ],
+    "deaths": [
+     -1.12333,
+     [
+      -1.28333,
+      -0.97
+     ]
+    ],
+    "hungry": [
+     -0.17414,
+     [
+      -0.18536,
+      -0.16295
+     ]
+    ],
+    "work": [
+     -0.0008,
+     [
+      -0.00108,
+      -0.00053
+     ]
+    ],
+    "fa_food": [
+     -0.34887,
+     [
+      -0.3627,
+      -0.33441
+     ]
+    ],
+    "fa_reg": [
+     0.02254,
+     [
+      0.01933,
+      0.02578
+     ]
+    ]
+   },
+   "json_reproduces_x24": true
+  }
+ }
+}

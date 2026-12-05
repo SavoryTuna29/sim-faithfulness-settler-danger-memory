@@ -1,0 +1,418 @@
+{
+ "label": "X28; simulation, assumed rates",
+ "fit": {
+  "n_trips": 61733,
+  "beta": {
+   "wolf": [
+    1.158,
+    0.002,
+    -0.742,
+    -0.081,
+    -0.854
+   ],
+   "bear": [
+    1.145,
+    0.086,
+    -0.776,
+    -0.041,
+    -1.026
+   ],
+   "hyena": [
+    1.128,
+    0.353,
+    -0.837,
+    0.124,
+    -1.162
+   ],
+   "drifter": [
+    1.287,
+    1.278,
+    -0.729,
+    -0.048,
+    -0.382
+   ],
+   "storm": "designer (storm only in storms)",
+   "cold": [
+    0.282,
+    0.094,
+    0.082,
+    -2.284,
+    0.216
+   ],
+   "heat": [
+    -0.066,
+    -0.242,
+    0.086,
+    -1.696,
+    0.27
+   ],
+   "fall": [
+    0.94,
+    -0.019,
+    -0.082,
+    -0.081,
+    0.262
+   ],
+   "drown": [
+    0.638,
+    -0.08,
+    -0.087,
+    -0.097,
+    0.006
+   ]
+  },
+  "recovery": {
+   "wolf armed": {
+    "learned": 0.476,
+    "designer": 0.5,
+    "within30": true
+   },
+   "bear armed": {
+    "learned": 0.46,
+    "designer": 0.5,
+    "within30": true
+   },
+   "hyena armed": {
+    "learned": 0.433,
+    "designer": 0.5,
+    "within30": true
+   },
+   "drifter armed": {
+    "learned": 0.483,
+    "designer": 0.5,
+    "within30": true
+   },
+   "cold gear": {
+    "learned": 0.102,
+    "designer": 0.15,
+    "within30": false
+   },
+   "heat gear": {
+    "learned": 0.184,
+    "designer": 0.15,
+    "within30": true
+   }
+  },
+  "all_six_within30": false,
+  "mult_learned_vs_designer": {
+   "wolf": {
+    "learned": [
+     3.182,
+     1.002,
+     0.476,
+     0.922,
+     0.426
+    ],
+    "designer": [
+     3.0,
+     1.0,
+     0.5,
+     1.0,
+     0.35
+    ]
+   },
+   "bear": {
+    "learned": [
+     3.143,
+     1.089,
+     0.46,
+     0.96,
+     0.358
+    ],
+    "designer": [
+     3.0,
+     1.0,
+     0.5,
+     1.0,
+     0.35
+    ]
+   },
+   "hyena": {
+    "learned": [
+     3.089,
+     1.423,
+     0.433,
+     1.132,
+     0.313
+    ],
+    "designer": [
+     3.0,
+     1.0,
+     0.5,
+     1.0,
+     0.35
+    ]
+   },
+   "drifter": {
+    "learned": [
+     3.624,
+     3.591,
+     0.483,
+     0.953,
+     0.682
+    ],
+    "designer": [
+     4.0,
+     5.0,
+     0.5,
+     1.0,
+     0.6
+    ]
+   },
+   "storm": {
+    "learned": [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "designer": [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "cold": {
+    "learned": [
+     1.326,
+     1.098,
+     1.085,
+     0.102,
+     1.241
+    ],
+    "designer": [
+     1.5,
+     1.0,
+     1.0,
+     0.15,
+     1.0
+    ]
+   },
+   "heat": {
+    "learned": [
+     0.936,
+     0.785,
+     1.09,
+     0.184,
+     1.31
+    ],
+    "designer": [
+     1.0,
+     1.0,
+     1.0,
+     0.15,
+     1.0
+    ]
+   },
+   "fall": {
+    "learned": [
+     2.56,
+     0.981,
+     0.921,
+     0.922,
+     1.3
+    ],
+    "designer": [
+     2.5,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "drown": {
+    "learned": [
+     1.893,
+     0.923,
+     0.916,
+     0.907,
+     1.006
+    ],
+    "designer": [
+     2.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "table": {
+  "coded": {
+   "out": 159.1,
+   "harm": 0.00916,
+   "deaths": 0.03,
+   "out_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "guard": {
+    "deaths": true,
+    "harm": true
+   }
+  },
+  "B*-old": {
+   "out": 170.7,
+   "harm": 0.00739,
+   "deaths": 0.037,
+   "out_vs_coded": [
+    11.6009,
+    [
+     9.5139,
+     13.7093
+    ]
+   ],
+   "guard": {
+    "deaths": true,
+    "harm": true
+   }
+  },
+  "full": {
+   "out": 165.3,
+   "harm": 0.00796,
+   "deaths": 0.027,
+   "out_vs_coded": [
+    6.1998,
+    [
+     4.2698,
+     8.2748
+    ]
+   ],
+   "guard": {
+    "deaths": true,
+    "harm": true
+   }
+  },
+  "own+seen": {
+   "out": 171.44,
+   "harm": 0.00797,
+   "deaths": 0.017,
+   "out_vs_coded": [
+    12.3392,
+    [
+     10.4066,
+     14.3282
+    ]
+   ],
+   "guard": {
+    "deaths": true,
+    "harm": true
+   }
+  },
+  "own": {
+   "out": 169.4,
+   "harm": 0.0078,
+   "deaths": 0.033,
+   "out_vs_coded": [
+    10.3027,
+    [
+     8.3006,
+     12.296
+    ]
+   ],
+   "guard": {
+    "deaths": true,
+    "harm": true
+   }
+  },
+  "oracle": {
+   "out": 169.03,
+   "harm": 0.01012,
+   "deaths": 0.167,
+   "out_vs_coded": [
+    9.9305,
+    [
+     8.0083,
+     11.827
+    ]
+   ],
+   "guard": {
+    "deaths": false,
+    "harm": false
+   }
+  },
+  "L-mult-x": {
+   "out": 165.85,
+   "harm": 0.00786,
+   "deaths": 0.043,
+   "out_vs_coded": [
+    6.7486,
+    [
+     4.6874,
+     8.8481
+    ]
+   ],
+   "guard": {
+    "deaths": true,
+    "harm": true
+   }
+  }
+ },
+ "ladder": {
+  "own+seen - own": [
+   2.0366,
+   [
+    0.7978,
+    3.3269
+   ]
+  ],
+  "full - own+seen": [
+   -6.1394,
+   [
+    -7.5814,
+    -4.6695
+   ]
+  ],
+  "oracle - full": [
+   3.7307,
+   [
+    1.8929,
+    5.62
+   ]
+  ],
+  "full - own": [
+   -4.1028,
+   [
+    -5.6808,
+    -2.4862
+   ]
+  ],
+  "oracle - own": [
+   -0.3722,
+   [
+    -1.8044,
+    1.0471
+   ]
+  ]
+ },
+ "full_vs_old": [
+  -5.401,
+  [
+   -7.346,
+   -3.4722
+  ]
+ ],
+ "deaths_full_vs_old": [
+  -0.01,
+  [
+   -0.0367,
+   0.0167
+  ]
+ ],
+ "lmult_vs_full": [
+  0.5488,
+  [
+   -1.0536,
+   2.1199
+  ]
+ ],
+ "lmult_matches": true,
+ "elapsed_s": 37.7
+}

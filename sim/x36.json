@@ -1,0 +1,274 @@
+{
+ "as X34, 12 days": {
+  "real": {
+   "out": 150.1,
+   "deaths": 55,
+   "harms": 27.16,
+   "dayjob_eve_share": 0.324
+  },
+  "real+dayjobs": {
+   "out": 174.82,
+   "deaths": 3,
+   "harms": 17.86,
+   "dayjob_eve_share": 0.0,
+   "out_vs_base": [
+    24.72,
+    [
+     23.146,
+     26.547
+    ]
+   ],
+   "harm_vs_base": [
+    -9.307,
+    [
+     -9.85,
+     -8.717
+    ]
+   ],
+   "deaths_vs_base": [
+    -0.173,
+    [
+     -0.227,
+     -0.123
+    ]
+   ]
+  },
+  "+rules": {
+   "out": 162.64,
+   "deaths": 1,
+   "harms": 14.31,
+   "dayjob_eve_share": 0.138
+  },
+  "+rules+dayjobs": {
+   "out": 166.49,
+   "deaths": 0,
+   "harms": 11.99,
+   "dayjob_eve_share": 0.0,
+   "out_vs_base": [
+    3.848,
+    [
+     2.543,
+     5.171
+    ]
+   ],
+   "harm_vs_base": [
+    -2.317,
+    [
+     -2.767,
+     -1.857
+    ]
+   ],
+   "deaths_vs_base": [
+    -0.003,
+    [
+     -0.01,
+     0.0
+    ]
+   ]
+  }
+ },
+ "as X34, 60 days": {
+  "real": {
+   "out": 676.07,
+   "deaths": 386,
+   "harms": 120.02,
+   "dayjob_eve_share": 0.312
+  },
+  "real+dayjobs": {
+   "out": 847.55,
+   "deaths": 72,
+   "harms": 85.89,
+   "dayjob_eve_share": 0.0,
+   "out_vs_base": [
+    171.483,
+    [
+     162.953,
+     180.689
+    ]
+   ],
+   "harm_vs_base": [
+    -34.133,
+    [
+     -35.537,
+     -32.723
+    ]
+   ],
+   "deaths_vs_base": [
+    -1.047,
+    [
+     -1.193,
+     -0.907
+    ]
+   ]
+  },
+  "+rules": {
+   "out": 809.47,
+   "deaths": 8,
+   "harms": 72.69,
+   "dayjob_eve_share": 0.142
+  },
+  "+rules+dayjobs": {
+   "out": 833.85,
+   "deaths": 3,
+   "harms": 60.13,
+   "dayjob_eve_share": 0.0,
+   "out_vs_base": [
+    24.388,
+    [
+     20.228,
+     28.869
+    ]
+   ],
+   "harm_vs_base": [
+    -12.56,
+    [
+     -13.607,
+     -11.51
+    ]
+   ],
+   "deaths_vs_base": [
+    -0.017,
+    [
+     -0.04,
+     0.003
+    ]
+   ]
+  }
+ },
+ "moderate, 12 days": {
+  "real": {
+   "out": 177.86,
+   "deaths": 1,
+   "harms": 17.84,
+   "dayjob_eve_share": 0.328
+  },
+  "real+dayjobs": {
+   "out": 191.97,
+   "deaths": 0,
+   "harms": 10.73,
+   "dayjob_eve_share": 0.0,
+   "out_vs_base": [
+    14.108,
+    [
+     12.771,
+     15.479
+    ]
+   ],
+   "harm_vs_base": [
+    -7.11,
+    [
+     -7.603,
+     -6.607
+    ]
+   ],
+   "deaths_vs_base": [
+    -0.003,
+    [
+     -0.01,
+     0.0
+    ]
+   ]
+  },
+  "+rules": {
+   "out": 177.98,
+   "deaths": 0,
+   "harms": 8.03,
+   "dayjob_eve_share": 0.135
+  },
+  "+rules+dayjobs": {
+   "out": 180.4,
+   "deaths": 0,
+   "harms": 6.45,
+   "dayjob_eve_share": 0.0,
+   "out_vs_base": [
+    2.426,
+    [
+     1.361,
+     3.438
+    ]
+   ],
+   "harm_vs_base": [
+    -1.58,
+    [
+     -1.89,
+     -1.24
+    ]
+   ],
+   "deaths_vs_base": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  }
+ },
+ "moderate, 60 days": {
+  "real": {
+   "out": 877.02,
+   "deaths": 6,
+   "harms": 87.92,
+   "dayjob_eve_share": 0.329
+  },
+  "real+dayjobs": {
+   "out": 949.22,
+   "deaths": 1,
+   "harms": 53.41,
+   "dayjob_eve_share": 0.0,
+   "out_vs_base": [
+    72.201,
+    [
+     67.726,
+     76.554
+    ]
+   ],
+   "harm_vs_base": [
+    -34.513,
+    [
+     -36.014,
+     -33.09
+    ]
+   ],
+   "deaths_vs_base": [
+    -0.017,
+    [
+     -0.037,
+     0.0
+    ]
+   ]
+  },
+  "+rules": {
+   "out": 908.48,
+   "deaths": 0,
+   "harms": 41.59,
+   "dayjob_eve_share": 0.136
+  },
+  "+rules+dayjobs": {
+   "out": 917.85,
+   "deaths": 0,
+   "harms": 33.05,
+   "dayjob_eve_share": 0.0,
+   "out_vs_base": [
+    9.376,
+    [
+     5.856,
+     12.884
+    ]
+   ],
+   "harm_vs_base": [
+    -8.537,
+    [
+     -9.46,
+     -7.593
+    ]
+   ],
+   "deaths_vs_base": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  }
+ }
+}

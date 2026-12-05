@@ -1,0 +1,238 @@
+{
+ "12 days": {
+  "coded": {
+   "out": 157.5,
+   "out_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00923,
+   "harm_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_total": 7,
+   "deaths_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.513,
+   "false_aversion": 0.116
+  },
+  "B*-old": {
+   "out": 169.3,
+   "out_vs_coded": [
+    11.7648,
+    [
+     9.4265,
+     14.1285
+    ]
+   ],
+   "harm": 0.00753,
+   "harm_vs_coded": [
+    -0.0017,
+    [
+     -0.0019,
+     -0.0015
+    ]
+   ],
+   "deaths_total": 6,
+   "deaths_vs_coded": [
+    -0.0033,
+    [
+     -0.0267,
+     0.02
+    ]
+   ],
+   "storm_harms_total": 635,
+   "evening_share": 0.497,
+   "false_aversion": 0.279
+  },
+  "full": {
+   "out": 163.8,
+   "out_vs_coded": [
+    6.2386,
+    [
+     4.0935,
+     8.2474
+    ]
+   ],
+   "harm": 0.00796,
+   "harm_vs_coded": [
+    -0.0013,
+    [
+     -0.0015,
+     -0.001
+    ]
+   ],
+   "deaths_total": 9,
+   "deaths_vs_coded": [
+    0.0067,
+    [
+     -0.0167,
+     0.0333
+    ]
+   ],
+   "storm_harms_total": 655,
+   "evening_share": 0.502,
+   "false_aversion": 0.283
+  },
+  "own+seen": {
+   "out": 170.5,
+   "out_vs_coded": [
+    12.9396,
+    [
+     10.9692,
+     14.8891
+    ]
+   ],
+   "harm": 0.00799,
+   "harm_vs_coded": [
+    -0.0012,
+    [
+     -0.0015,
+     -0.001
+    ]
+   ],
+   "deaths_total": 12,
+   "deaths_vs_coded": [
+    0.0167,
+    [
+     -0.0133,
+     0.0467
+    ]
+   ],
+   "storm_harms_total": 698,
+   "evening_share": 0.506,
+   "false_aversion": 0.143
+  }
+ },
+ "60 days": {
+  "coded": {
+   "out": 755.6,
+   "out_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00975,
+   "harm_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_total": 156,
+   "deaths_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.505,
+   "false_aversion": 0.529
+  },
+  "B*-old": {
+   "out": 830.1,
+   "out_vs_coded": [
+    74.4483,
+    [
+     64.1759,
+     84.4527
+    ]
+   ],
+   "harm": 0.00742,
+   "harm_vs_coded": [
+    -0.0023,
+    [
+     -0.0025,
+     -0.0022
+    ]
+   ],
+   "deaths_total": 93,
+   "deaths_vs_coded": [
+    -0.21,
+    [
+     -0.32,
+     -0.11
+    ]
+   ],
+   "storm_harms_total": 3298,
+   "evening_share": 0.501,
+   "false_aversion": 0.318
+  },
+  "full": {
+   "out": 792.6,
+   "out_vs_coded": [
+    36.9649,
+    [
+     28.6361,
+     45.3695
+    ]
+   ],
+   "harm": 0.00751,
+   "harm_vs_coded": [
+    -0.0022,
+    [
+     -0.0024,
+     -0.0021
+    ]
+   ],
+   "deaths_total": 23,
+   "deaths_vs_coded": [
+    -0.4433,
+    [
+     -0.53,
+     -0.36
+    ]
+   ],
+   "storm_harms_total": 3403,
+   "evening_share": 0.502,
+   "false_aversion": 0.304
+  },
+  "own+seen": {
+   "out": 841.8,
+   "out_vs_coded": [
+    86.1301,
+    [
+     77.9223,
+     94.2182
+    ]
+   ],
+   "harm": 0.00808,
+   "harm_vs_coded": [
+    -0.0017,
+    [
+     -0.0018,
+     -0.0015
+    ]
+   ],
+   "deaths_total": 44,
+   "deaths_vs_coded": [
+    -0.3733,
+    [
+     -0.47,
+     -0.28
+    ]
+   ],
+   "storm_harms_total": 3512,
+   "evening_share": 0.508,
+   "false_aversion": 0.07
+  }
+ }
+}

@@ -1,0 +1,750 @@
+{
+ "12 days": {
+  "coded": {
+   "out": 181.2,
+   "out_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "out_vs_ownseen": [
+    -1.9945,
+    [
+     -3.6586,
+     -0.4696
+    ]
+   ],
+   "out_vs_rules": [
+    -0.168,
+    [
+     -1.825,
+     1.4235
+    ]
+   ],
+   "deaths_vs_rules": [
+    0.0367,
+    [
+     0.0167,
+     0.06
+    ]
+   ],
+   "evening_vs_rules": [
+    0.0073,
+    [
+     0.0053,
+     0.0093
+    ]
+   ],
+   "home_eve": 0.182,
+   "deaths_total": 11,
+   "deaths_vs_ownseen": [
+    0.0033,
+    [
+     -0.0267,
+     0.0333
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.509,
+   "armed": 0.077,
+   "gear": 0.265,
+   "group": 0.047,
+   "indiv_avoidJ": 0.004,
+   "indiv_profL1": 0.0597,
+   "indiv_mean": 0.032,
+   "profL1_vs_ownseen": [
+    -0.0242,
+    [
+     -0.0262,
+     -0.0223
+    ]
+   ]
+  },
+  "own+seen": {
+   "out": 183.2,
+   "out_vs_coded": [
+    1.9945,
+    [
+     0.4221,
+     3.6699
+    ]
+   ],
+   "out_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "out_vs_rules": [
+    1.8264,
+    [
+     0.9202,
+     2.7764
+    ]
+   ],
+   "deaths_vs_rules": [
+    0.0333,
+    [
+     0.0133,
+     0.0567
+    ]
+   ],
+   "evening_vs_rules": [
+    0.005,
+    [
+     0.0004,
+     0.0095
+    ]
+   ],
+   "home_eve": 0.087,
+   "deaths_total": 10,
+   "deaths_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "storm_harms_total": 671,
+   "evening_share": 0.507,
+   "armed": 0.573,
+   "gear": 0.439,
+   "group": 0.176,
+   "indiv_avoidJ": 0.306,
+   "indiv_profL1": 0.0839,
+   "indiv_mean": 0.195,
+   "profL1_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "own+seen+planner": {
+   "out": 180.86,
+   "out_vs_coded": [
+    -0.3384,
+    [
+     -2.0177,
+     1.3369
+    ]
+   ],
+   "out_vs_ownseen": [
+    -2.3329,
+    [
+     -3.4665,
+     -1.1307
+    ]
+   ],
+   "out_vs_rules": [
+    -0.5064,
+    [
+     -1.6363,
+     0.6528
+    ]
+   ],
+   "deaths_vs_rules": [
+    0.0133,
+    [
+     0.0033,
+     0.0267
+    ]
+   ],
+   "evening_vs_rules": [
+    -0.0105,
+    [
+     -0.0149,
+     -0.0062
+    ]
+   ],
+   "home_eve": 0.148,
+   "deaths_total": 4,
+   "deaths_vs_ownseen": [
+    -0.02,
+    [
+     -0.0467,
+     0.0033
+    ]
+   ],
+   "storm_harms_total": 540,
+   "evening_share": 0.492,
+   "armed": 0.572,
+   "gear": 0.436,
+   "group": 0.168,
+   "indiv_avoidJ": 0.306,
+   "indiv_profL1": 0.0885,
+   "indiv_mean": 0.197,
+   "profL1_vs_ownseen": [
+    0.0046,
+    [
+     0.0026,
+     0.0068
+    ]
+   ]
+  },
+  "+rules": {
+   "out": 181.37,
+   "out_vs_coded": [
+    0.168,
+    [
+     -1.5192,
+     1.7979
+    ]
+   ],
+   "out_vs_ownseen": [
+    -1.8264,
+    [
+     -2.7507,
+     -0.8652
+    ]
+   ],
+   "out_vs_rules": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_vs_rules": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "evening_vs_rules": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "home_eve": 0.159,
+   "deaths_total": 0,
+   "deaths_vs_ownseen": [
+    -0.0333,
+    [
+     -0.0567,
+     -0.0133
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.502,
+   "armed": 0.569,
+   "gear": 0.436,
+   "group": 0.167,
+   "indiv_avoidJ": 0.298,
+   "indiv_profL1": 0.0786,
+   "indiv_mean": 0.188,
+   "profL1_vs_ownseen": [
+    -0.0054,
+    [
+     -0.0073,
+     -0.0035
+    ]
+   ]
+  },
+  "+rules+planner": {
+   "out": 179.53,
+   "out_vs_coded": [
+    -1.6731,
+    [
+     -3.2646,
+     -0.032
+    ]
+   ],
+   "out_vs_ownseen": [
+    -3.6676,
+    [
+     -4.8466,
+     -2.3748
+    ]
+   ],
+   "out_vs_rules": [
+    -1.8411,
+    [
+     -2.9774,
+     -0.7606
+    ]
+   ],
+   "deaths_vs_rules": [
+    0.0033,
+    [
+     0.0,
+     0.01
+    ]
+   ],
+   "evening_vs_rules": [
+    -0.0083,
+    [
+     -0.0102,
+     -0.0062
+    ]
+   ],
+   "home_eve": 0.195,
+   "deaths_total": 1,
+   "deaths_vs_ownseen": [
+    -0.03,
+    [
+     -0.0533,
+     -0.0067
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.494,
+   "armed": 0.568,
+   "gear": 0.432,
+   "group": 0.164,
+   "indiv_avoidJ": 0.3,
+   "indiv_profL1": 0.0827,
+   "indiv_mean": 0.191,
+   "profL1_vs_ownseen": [
+    -0.0013,
+    [
+     -0.0032,
+     0.0007
+    ]
+   ]
+  },
+  "+rules+planner+style0.3": {
+   "out": 179.48,
+   "out_vs_coded": [
+    -1.7252,
+    [
+     -3.4432,
+     0.0578
+    ]
+   ],
+   "out_vs_ownseen": [
+    -3.7197,
+    [
+     -4.9557,
+     -2.5347
+    ]
+   ],
+   "out_vs_rules": [
+    -1.8932,
+    [
+     -2.9792,
+     -0.8529
+    ]
+   ],
+   "deaths_vs_rules": [
+    0.0033,
+    [
+     0.0,
+     0.01
+    ]
+   ],
+   "evening_vs_rules": [
+    -0.013,
+    [
+     -0.0152,
+     -0.0107
+    ]
+   ],
+   "home_eve": 0.206,
+   "deaths_total": 1,
+   "deaths_vs_ownseen": [
+    -0.03,
+    [
+     -0.0567,
+     -0.01
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.489,
+   "armed": 0.556,
+   "gear": 0.454,
+   "group": 0.16,
+   "indiv_avoidJ": 0.302,
+   "indiv_profL1": 0.119,
+   "indiv_mean": 0.211,
+   "profL1_vs_ownseen": [
+    0.0351,
+    [
+     0.0331,
+     0.0372
+    ]
+   ]
+  }
+ },
+ "60 days": {
+  "coded": {
+   "out": 895.14,
+   "out_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "out_vs_ownseen": [
+    -24.1821,
+    [
+     -31.1048,
+     -17.6772
+    ]
+   ],
+   "out_vs_rules": [
+    -22.8526,
+    [
+     -29.1096,
+     -16.7269
+    ]
+   ],
+   "deaths_vs_rules": [
+    0.4,
+    [
+     0.32,
+     0.4801
+    ]
+   ],
+   "evening_vs_rules": [
+    -0.0015,
+    [
+     -0.0027,
+     -0.0002
+    ]
+   ],
+   "home_eve": 0.219,
+   "deaths_total": 128,
+   "deaths_vs_ownseen": [
+    0.2567,
+    [
+     0.17,
+     0.35
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.505,
+   "armed": 0.079,
+   "gear": 0.304,
+   "group": 0.041,
+   "indiv_avoidJ": 0.005,
+   "indiv_profL1": 0.0333,
+   "indiv_mean": 0.019,
+   "profL1_vs_ownseen": [
+    -0.0113,
+    [
+     -0.0125,
+     -0.0102
+    ]
+   ]
+  },
+  "own+seen": {
+   "out": 919.33,
+   "out_vs_coded": [
+    24.1821,
+    [
+     17.7151,
+     30.9444
+    ]
+   ],
+   "out_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "out_vs_rules": [
+    1.3295,
+    [
+     -2.3512,
+     4.7772
+    ]
+   ],
+   "deaths_vs_rules": [
+    0.1433,
+    [
+     0.0967,
+     0.1967
+    ]
+   ],
+   "evening_vs_rules": [
+    0.0016,
+    [
+     -0.0007,
+     0.004
+    ]
+   ],
+   "home_eve": 0.109,
+   "deaths_total": 51,
+   "deaths_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "storm_harms_total": 3579,
+   "evening_share": 0.508,
+   "armed": 0.542,
+   "gear": 0.422,
+   "group": 0.145,
+   "indiv_avoidJ": 0.397,
+   "indiv_profL1": 0.0446,
+   "indiv_mean": 0.221,
+   "profL1_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "own+seen+planner": {
+   "out": 910.68,
+   "out_vs_coded": [
+    15.5318,
+    [
+     8.9544,
+     21.9596
+    ]
+   ],
+   "out_vs_ownseen": [
+    -8.6503,
+    [
+     -12.8546,
+     -4.4464
+    ]
+   ],
+   "out_vs_rules": [
+    -7.3208,
+    [
+     -11.1612,
+     -3.4554
+    ]
+   ],
+   "deaths_vs_rules": [
+    0.0767,
+    [
+     0.0367,
+     0.12
+    ]
+   ],
+   "evening_vs_rules": [
+    -0.0063,
+    [
+     -0.0085,
+     -0.0041
+    ]
+   ],
+   "home_eve": 0.149,
+   "deaths_total": 31,
+   "deaths_vs_ownseen": [
+    -0.0667,
+    [
+     -0.13,
+     -0.0033
+    ]
+   ],
+   "storm_harms_total": 3317,
+   "evening_share": 0.5,
+   "armed": 0.539,
+   "gear": 0.421,
+   "group": 0.14,
+   "indiv_avoidJ": 0.391,
+   "indiv_profL1": 0.0457,
+   "indiv_mean": 0.218,
+   "profL1_vs_ownseen": [
+    0.0011,
+    [
+     -0.0001,
+     0.0022
+    ]
+   ]
+  },
+  "+rules": {
+   "out": 918.0,
+   "out_vs_coded": [
+    22.8526,
+    [
+     16.7068,
+     29.1298
+    ]
+   ],
+   "out_vs_ownseen": [
+    -1.3295,
+    [
+     -5.058,
+     2.2773
+    ]
+   ],
+   "out_vs_rules": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_vs_rules": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "evening_vs_rules": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "home_eve": 0.17,
+   "deaths_total": 8,
+   "deaths_vs_ownseen": [
+    -0.1433,
+    [
+     -0.1967,
+     -0.09
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.506,
+   "armed": 0.529,
+   "gear": 0.42,
+   "group": 0.138,
+   "indiv_avoidJ": 0.396,
+   "indiv_profL1": 0.0385,
+   "indiv_mean": 0.217,
+   "profL1_vs_ownseen": [
+    -0.0061,
+    [
+     -0.0071,
+     -0.005
+    ]
+   ]
+  },
+  "+rules+planner": {
+   "out": 912.4,
+   "out_vs_coded": [
+    17.2528,
+    [
+     11.172,
+     23.6127
+    ]
+   ],
+   "out_vs_ownseen": [
+    -6.9294,
+    [
+     -10.9293,
+     -3.026
+    ]
+   ],
+   "out_vs_rules": [
+    -5.5999,
+    [
+     -9.3979,
+     -1.9789
+    ]
+   ],
+   "deaths_vs_rules": [
+    -0.0067,
+    [
+     -0.03,
+     0.0167
+    ]
+   ],
+   "evening_vs_rules": [
+    -0.0047,
+    [
+     -0.0056,
+     -0.0038
+    ]
+   ],
+   "home_eve": 0.193,
+   "deaths_total": 6,
+   "deaths_vs_ownseen": [
+    -0.15,
+    [
+     -0.2,
+     -0.1033
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.502,
+   "armed": 0.53,
+   "gear": 0.419,
+   "group": 0.136,
+   "indiv_avoidJ": 0.397,
+   "indiv_profL1": 0.0398,
+   "indiv_mean": 0.218,
+   "profL1_vs_ownseen": [
+    -0.0048,
+    [
+     -0.0059,
+     -0.0039
+    ]
+   ]
+  },
+  "+rules+planner+style0.3": {
+   "out": 907.69,
+   "out_vs_coded": [
+    12.5511,
+    [
+     5.799,
+     19.1056
+    ]
+   ],
+   "out_vs_ownseen": [
+    -11.631,
+    [
+     -15.6933,
+     -7.8158
+    ]
+   ],
+   "out_vs_rules": [
+    -10.3016,
+    [
+     -13.7346,
+     -6.7587
+    ]
+   ],
+   "deaths_vs_rules": [
+    -0.0133,
+    [
+     -0.0367,
+     0.01
+    ]
+   ],
+   "evening_vs_rules": [
+    -0.0066,
+    [
+     -0.0077,
+     -0.0055
+    ]
+   ],
+   "home_eve": 0.2,
+   "deaths_total": 4,
+   "deaths_vs_ownseen": [
+    -0.1567,
+    [
+     -0.2067,
+     -0.1067
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.5,
+   "armed": 0.524,
+   "gear": 0.434,
+   "group": 0.138,
+   "indiv_avoidJ": 0.392,
+   "indiv_profL1": 0.0895,
+   "indiv_mean": 0.241,
+   "profL1_vs_ownseen": [
+    0.0449,
+    [
+     0.0434,
+     0.0464
+    ]
+   ]
+  }
+ }
+}

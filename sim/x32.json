@@ -1,0 +1,454 @@
+{
+ "12 days": {
+  "coded": {
+   "out": 157.67,
+   "out_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "out_vs_ownseen": [
+    -12.9168,
+    [
+     -14.9823,
+     -10.9029
+    ]
+   ],
+   "out_vs_oldgossip": [
+    -7.4712,
+    [
+     -9.3776,
+     -5.3959
+    ]
+   ],
+   "harm": 0.00926,
+   "harm_vs_ownseen": [
+    0.0014,
+    [
+     0.0011,
+     0.0017
+    ]
+   ],
+   "false_aversion": 0.087,
+   "deaths_total": 8,
+   "deaths_vs_ownseen": [
+    -0.02,
+    [
+     -0.05,
+     0.01
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.516,
+   "armed": 0.073,
+   "gear": 0.278,
+   "group": 0.048,
+   "indiv_avoidJ": 0.004,
+   "indiv_profL1": 0.0578,
+   "indiv_mean": 0.031,
+   "profL1_vs_ownseen": [
+    -0.026,
+    [
+     -0.028,
+     -0.024
+    ]
+   ]
+  },
+  "own+seen": {
+   "out": 170.59,
+   "out_vs_coded": [
+    12.9168,
+    [
+     10.9324,
+     14.9674
+    ]
+   ],
+   "out_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "out_vs_oldgossip": [
+    5.4456,
+    [
+     4.1727,
+     6.905
+    ]
+   ],
+   "harm": 0.00786,
+   "harm_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "false_aversion": 0.132,
+   "deaths_total": 14,
+   "deaths_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "storm_harms_total": 702,
+   "evening_share": 0.506,
+   "armed": 0.577,
+   "gear": 0.44,
+   "group": 0.174,
+   "indiv_avoidJ": 0.303,
+   "indiv_profL1": 0.0838,
+   "indiv_mean": 0.194,
+   "profL1_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "+old gossip": {
+   "out": 165.14,
+   "out_vs_coded": [
+    7.4712,
+    [
+     5.4225,
+     9.397
+    ]
+   ],
+   "out_vs_ownseen": [
+    -5.4456,
+    [
+     -6.8325,
+     -4.0807
+    ]
+   ],
+   "out_vs_oldgossip": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00795,
+   "harm_vs_ownseen": [
+    0.0001,
+    [
+     -0.0001,
+     0.0003
+    ]
+   ],
+   "false_aversion": 0.234,
+   "deaths_total": 14,
+   "deaths_vs_ownseen": [
+    0.0,
+    [
+     -0.0333,
+     0.03
+    ]
+   ],
+   "storm_harms_total": 625,
+   "evening_share": 0.504,
+   "armed": 0.594,
+   "gear": 0.453,
+   "group": 0.187,
+   "indiv_avoidJ": 0.222,
+   "indiv_profL1": 0.0871,
+   "indiv_mean": 0.155,
+   "profL1_vs_ownseen": [
+    0.0033,
+    [
+     0.0013,
+     0.0053
+    ]
+   ]
+  },
+  "+trip gossip": {
+   "out": 172.19,
+   "out_vs_coded": [
+    14.5214,
+    [
+     12.3479,
+     16.5462
+    ]
+   ],
+   "out_vs_ownseen": [
+    1.6046,
+    [
+     0.1951,
+     3.0439
+    ]
+   ],
+   "out_vs_oldgossip": [
+    7.0502,
+    [
+     5.5537,
+     8.5158
+    ]
+   ],
+   "harm": 0.00794,
+   "harm_vs_ownseen": [
+    0.0001,
+    [
+     -0.0001,
+     0.0003
+    ]
+   ],
+   "false_aversion": 0.076,
+   "deaths_total": 17,
+   "deaths_vs_ownseen": [
+    0.01,
+    [
+     -0.0267,
+     0.0433
+    ]
+   ],
+   "storm_harms_total": 693,
+   "evening_share": 0.508,
+   "armed": 0.559,
+   "gear": 0.434,
+   "group": 0.173,
+   "indiv_avoidJ": 0.279,
+   "indiv_profL1": 0.0812,
+   "indiv_mean": 0.18,
+   "profL1_vs_ownseen": [
+    -0.0026,
+    [
+     -0.0046,
+     -0.0007
+    ]
+   ]
+  }
+ },
+ "60 days": {
+  "coded": {
+   "out": 756.55,
+   "out_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "out_vs_ownseen": [
+    -80.6222,
+    [
+     -88.0612,
+     -73.1034
+    ]
+   ],
+   "out_vs_oldgossip": [
+    -43.8242,
+    [
+     -52.4451,
+     -34.947
+    ]
+   ],
+   "harm": 0.00972,
+   "harm_vs_ownseen": [
+    0.0016,
+    [
+     0.0015,
+     0.0017
+    ]
+   ],
+   "false_aversion": 0.491,
+   "deaths_total": 148,
+   "deaths_vs_ownseen": [
+    0.3033,
+    [
+     0.2167,
+     0.3901
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.507,
+   "armed": 0.081,
+   "gear": 0.307,
+   "group": 0.042,
+   "indiv_avoidJ": 0.005,
+   "indiv_profL1": 0.0337,
+   "indiv_mean": 0.019,
+   "profL1_vs_ownseen": [
+    -0.011,
+    [
+     -0.0122,
+     -0.0099
+    ]
+   ]
+  },
+  "own+seen": {
+   "out": 837.17,
+   "out_vs_coded": [
+    80.6222,
+    [
+     73.1369,
+     88.0765
+    ]
+   ],
+   "out_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "out_vs_oldgossip": [
+    36.7981,
+    [
+     30.6654,
+     42.6937
+    ]
+   ],
+   "harm": 0.00812,
+   "harm_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "false_aversion": 0.069,
+   "deaths_total": 57,
+   "deaths_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "storm_harms_total": 3654,
+   "evening_share": 0.508,
+   "armed": 0.545,
+   "gear": 0.424,
+   "group": 0.147,
+   "indiv_avoidJ": 0.396,
+   "indiv_profL1": 0.0447,
+   "indiv_mean": 0.221,
+   "profL1_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "+old gossip": {
+   "out": 800.38,
+   "out_vs_coded": [
+    43.8242,
+    [
+     35.2635,
+     51.9033
+    ]
+   ],
+   "out_vs_ownseen": [
+    -36.7981,
+    [
+     -43.0166,
+     -31.0651
+    ]
+   ],
+   "out_vs_oldgossip": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00764,
+   "harm_vs_ownseen": [
+    -0.0005,
+    [
+     -0.0006,
+     -0.0004
+    ]
+   ],
+   "false_aversion": 0.241,
+   "deaths_total": 28,
+   "deaths_vs_ownseen": [
+    -0.0967,
+    [
+     -0.1567,
+     -0.0433
+    ]
+   ],
+   "storm_harms_total": 3414,
+   "evening_share": 0.503,
+   "armed": 0.582,
+   "gear": 0.447,
+   "group": 0.178,
+   "indiv_avoidJ": 0.212,
+   "indiv_profL1": 0.054,
+   "indiv_mean": 0.133,
+   "profL1_vs_ownseen": [
+    0.0093,
+    [
+     0.008,
+     0.0106
+    ]
+   ]
+  },
+  "+trip gossip": {
+   "out": 837.76,
+   "out_vs_coded": [
+    81.2076,
+    [
+     74.2361,
+     88.806
+    ]
+   ],
+   "out_vs_ownseen": [
+    0.5854,
+    [
+     -5.2815,
+     5.9357
+    ]
+   ],
+   "out_vs_oldgossip": [
+    37.3834,
+    [
+     30.6116,
+     44.5608
+    ]
+   ],
+   "harm": 0.0083,
+   "harm_vs_ownseen": [
+    0.0002,
+    [
+     0.0001,
+     0.0003
+    ]
+   ],
+   "false_aversion": 0.031,
+   "deaths_total": 51,
+   "deaths_vs_ownseen": [
+    -0.02,
+    [
+     -0.0833,
+     0.0467
+    ]
+   ],
+   "storm_harms_total": 3628,
+   "evening_share": 0.508,
+   "armed": 0.539,
+   "gear": 0.422,
+   "group": 0.144,
+   "indiv_avoidJ": 0.381,
+   "indiv_profL1": 0.0428,
+   "indiv_mean": 0.212,
+   "profL1_vs_ownseen": [
+    -0.0019,
+    [
+     -0.0031,
+     -0.0007
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,406 @@
+{
+ "12 days": {
+  "coded": {
+   "out": 159.03,
+   "out_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "out_vs_ownseen": [
+    -13.5399,
+    [
+     -15.6428,
+     -11.3915
+    ]
+   ],
+   "deaths_total": 10,
+   "deaths_vs_ownseen": [
+    -0.0167,
+    [
+     -0.0467,
+     0.0133
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.51,
+   "armed": 0.072,
+   "gear": 0.27,
+   "group": 0.046,
+   "indiv_avoidJ": 0.004,
+   "indiv_profL1": 0.0573,
+   "indiv_mean": 0.031,
+   "profL1_vs_ownseen": [
+    -0.0253,
+    [
+     -0.0272,
+     -0.0234
+    ]
+   ]
+  },
+  "own+seen": {
+   "out": 172.57,
+   "out_vs_coded": [
+    13.5399,
+    [
+     11.4294,
+     15.669
+    ]
+   ],
+   "out_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_total": 15,
+   "deaths_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "storm_harms_total": 663,
+   "evening_share": 0.506,
+   "armed": 0.574,
+   "gear": 0.439,
+   "group": 0.176,
+   "indiv_avoidJ": 0.289,
+   "indiv_profL1": 0.0825,
+   "indiv_mean": 0.186,
+   "profL1_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "+rules": {
+   "out": 164.29,
+   "out_vs_coded": [
+    5.2573,
+    [
+     3.3544,
+     7.1483
+    ]
+   ],
+   "out_vs_ownseen": [
+    -8.2826,
+    [
+     -9.4083,
+     -7.1528
+    ]
+   ],
+   "deaths_total": 1,
+   "deaths_vs_ownseen": [
+    -0.0467,
+    [
+     -0.0733,
+     -0.0233
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.502,
+   "armed": 0.565,
+   "gear": 0.438,
+   "group": 0.167,
+   "indiv_avoidJ": 0.287,
+   "indiv_profL1": 0.0774,
+   "indiv_mean": 0.182,
+   "profL1_vs_ownseen": [
+    -0.0052,
+    [
+     -0.007,
+     -0.0034
+    ]
+   ]
+  },
+  "+rules+style0.15": {
+   "out": 163.83,
+   "out_vs_coded": [
+    4.7998,
+    [
+     2.8576,
+     6.7659
+    ]
+   ],
+   "out_vs_ownseen": [
+    -8.7401,
+    [
+     -10.0826,
+     -7.3878
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_ownseen": [
+    -0.05,
+    [
+     -0.0767,
+     -0.0267
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.502,
+   "armed": 0.56,
+   "gear": 0.44,
+   "group": 0.166,
+   "indiv_avoidJ": 0.286,
+   "indiv_profL1": 0.0898,
+   "indiv_mean": 0.188,
+   "profL1_vs_ownseen": [
+    0.0072,
+    [
+     0.0053,
+     0.0094
+    ]
+   ]
+  },
+  "+rules+style0.3": {
+   "out": 163.28,
+   "out_vs_coded": [
+    4.2454,
+    [
+     2.2944,
+     6.204
+    ]
+   ],
+   "out_vs_ownseen": [
+    -9.2945,
+    [
+     -10.7355,
+     -7.8074
+    ]
+   ],
+   "deaths_total": 1,
+   "deaths_vs_ownseen": [
+    -0.0467,
+    [
+     -0.0733,
+     -0.02
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.502,
+   "armed": 0.558,
+   "gear": 0.449,
+   "group": 0.171,
+   "indiv_avoidJ": 0.288,
+   "indiv_profL1": 0.1131,
+   "indiv_mean": 0.2,
+   "profL1_vs_ownseen": [
+    0.0306,
+    [
+     0.0285,
+     0.0327
+    ]
+   ]
+  }
+ },
+ "60 days": {
+  "coded": {
+   "out": 754.78,
+   "out_vs_coded": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "out_vs_ownseen": [
+    -95.209,
+    [
+     -103.0942,
+     -87.5206
+    ]
+   ],
+   "deaths_total": 159,
+   "deaths_vs_ownseen": [
+    0.3633,
+    [
+     0.2733,
+     0.4501
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.504,
+   "armed": 0.076,
+   "gear": 0.31,
+   "group": 0.041,
+   "indiv_avoidJ": 0.005,
+   "indiv_profL1": 0.034,
+   "indiv_mean": 0.02,
+   "profL1_vs_ownseen": [
+    -0.0102,
+    [
+     -0.0114,
+     -0.009
+    ]
+   ]
+  },
+  "own+seen": {
+   "out": 849.99,
+   "out_vs_coded": [
+    95.209,
+    [
+     87.6778,
+     102.8522
+    ]
+   ],
+   "out_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_total": 50,
+   "deaths_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "storm_harms_total": 3640,
+   "evening_share": 0.508,
+   "armed": 0.54,
+   "gear": 0.422,
+   "group": 0.149,
+   "indiv_avoidJ": 0.375,
+   "indiv_profL1": 0.0442,
+   "indiv_mean": 0.21,
+   "profL1_vs_ownseen": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  "+rules": {
+   "out": 814.08,
+   "out_vs_coded": [
+    59.2939,
+    [
+     52.1036,
+     66.3819
+    ]
+   ],
+   "out_vs_ownseen": [
+    -35.9151,
+    [
+     -40.4504,
+     -31.2845
+    ]
+   ],
+   "deaths_total": 8,
+   "deaths_vs_ownseen": [
+    -0.14,
+    [
+     -0.1867,
+     -0.0933
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.506,
+   "armed": 0.531,
+   "gear": 0.421,
+   "group": 0.14,
+   "indiv_avoidJ": 0.381,
+   "indiv_profL1": 0.0387,
+   "indiv_mean": 0.21,
+   "profL1_vs_ownseen": [
+    -0.0056,
+    [
+     -0.0067,
+     -0.0045
+    ]
+   ]
+  },
+  "+rules+style0.15": {
+   "out": 811.28,
+   "out_vs_coded": [
+    56.4942,
+    [
+     49.3723,
+     63.4996
+    ]
+   ],
+   "out_vs_ownseen": [
+    -38.7147,
+    [
+     -43.6695,
+     -33.8752
+    ]
+   ],
+   "deaths_total": 5,
+   "deaths_vs_ownseen": [
+    -0.15,
+    [
+     -0.1967,
+     -0.1033
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.506,
+   "armed": 0.529,
+   "gear": 0.424,
+   "group": 0.14,
+   "indiv_avoidJ": 0.381,
+   "indiv_profL1": 0.0575,
+   "indiv_mean": 0.219,
+   "profL1_vs_ownseen": [
+    0.0133,
+    [
+     0.012,
+     0.0145
+    ]
+   ]
+  },
+  "+rules+style0.3": {
+   "out": 807.66,
+   "out_vs_coded": [
+    52.8752,
+    [
+     45.3995,
+     60.2631
+    ]
+   ],
+   "out_vs_ownseen": [
+    -42.3337,
+    [
+     -47.1889,
+     -37.4167
+    ]
+   ],
+   "deaths_total": 5,
+   "deaths_vs_ownseen": [
+    -0.15,
+    [
+     -0.1967,
+     -0.1033
+    ]
+   ],
+   "storm_harms_total": 0,
+   "evening_share": 0.505,
+   "armed": 0.529,
+   "gear": 0.433,
+   "group": 0.144,
+   "indiv_avoidJ": 0.377,
+   "indiv_profL1": 0.0865,
+   "indiv_mean": 0.232,
+   "profL1_vs_ownseen": [
+    0.0423,
+    [
+     0.0408,
+     0.0436
+    ]
+   ]
+  }
+ }
+}

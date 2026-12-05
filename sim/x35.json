@@ -1,0 +1,374 @@
+{
+ "as X34, 12 days": {
+  "real": {
+   "out": 150.64,
+   "out_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_total": 51,
+   "deaths_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.01165,
+   "fa": 0.0
+  },
+  "candidate": {
+   "out": 163.29,
+   "out_vs_real": [
+    12.658,
+    [
+     10.836,
+     14.559
+    ]
+   ],
+   "deaths_total": 2,
+   "deaths_vs_real": [
+    -0.163,
+    [
+     -0.217,
+     -0.113
+    ]
+   ],
+   "harm": 0.00629,
+   "fa": 0.075
+  },
+  "cand-taste": {
+   "out": 165.3,
+   "out_vs_real": [
+    14.66,
+    [
+     12.745,
+     16.467
+    ]
+   ],
+   "deaths_total": 2,
+   "deaths_vs_real": [
+    -0.163,
+    [
+     -0.217,
+     -0.113
+    ]
+   ],
+   "harm": 0.0061,
+   "fa": 0.083
+  }
+ },
+ "as X34, 60 days": {
+  "real": {
+   "out": 684.1,
+   "out_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_total": 332,
+   "deaths_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.01111,
+   "fa": 0.0
+  },
+  "candidate": {
+   "out": 804.54,
+   "out_vs_real": [
+    120.437,
+    [
+     111.849,
+     128.953
+    ]
+   ],
+   "deaths_total": 9,
+   "deaths_vs_real": [
+    -1.077,
+    [
+     -1.21,
+     -0.95
+    ]
+   ],
+   "harm": 0.00645,
+   "fa": 0.029
+  },
+  "cand-taste": {
+   "out": 813.82,
+   "out_vs_real": [
+    129.724,
+    [
+     121.391,
+     138.544
+    ]
+   ],
+   "deaths_total": 10,
+   "deaths_vs_real": [
+    -1.073,
+    [
+     -1.207,
+     -0.953
+    ]
+   ],
+   "harm": 0.00635,
+   "fa": 0.036
+  }
+ },
+ "moderate, 12 days": {
+  "real": {
+   "out": 177.61,
+   "out_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_total": 1,
+   "deaths_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00756,
+   "fa": 0.0
+  },
+  "candidate": {
+   "out": 179.35,
+   "out_vs_real": [
+    1.74,
+    [
+     0.225,
+     3.215
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_real": [
+    -0.003,
+    [
+     -0.01,
+     0.0
+    ]
+   ],
+   "harm": 0.0035,
+   "fa": 0.057
+  },
+  "cand-taste": {
+   "out": 180.99,
+   "out_vs_real": [
+    3.384,
+    [
+     1.784,
+     5.016
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_real": [
+    -0.003,
+    [
+     -0.01,
+     0.0
+    ]
+   ],
+   "harm": 0.00342,
+   "fa": 0.054
+  }
+ },
+ "moderate, 60 days": {
+  "real": {
+   "out": 874.91,
+   "out_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_total": 11,
+   "deaths_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00749,
+   "fa": 0.0
+  },
+  "candidate": {
+   "out": 898.62,
+   "out_vs_real": [
+    23.712,
+    [
+     18.867,
+     28.663
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_real": [
+    -0.037,
+    [
+     -0.06,
+     -0.017
+    ]
+   ],
+   "harm": 0.00387,
+   "fa": 0.019
+  },
+  "cand-taste": {
+   "out": 905.64,
+   "out_vs_real": [
+    30.73,
+    [
+     25.918,
+     35.608
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_real": [
+    -0.037,
+    [
+     -0.06,
+     -0.017
+    ]
+   ],
+   "harm": 0.00384,
+   "fa": 0.018
+  }
+ },
+ "strong, 12 days": {
+  "real": {
+   "out": 191.1,
+   "out_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00502,
+   "fa": 0.0
+  },
+  "candidate": {
+   "out": 188.55,
+   "out_vs_real": [
+    -2.559,
+    [
+     -3.954,
+     -1.217
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00189,
+   "fa": 0.045
+  },
+  "cand-taste": {
+   "out": 189.42,
+   "out_vs_real": [
+    -1.682,
+    [
+     -3.104,
+     -0.235
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00194,
+   "fa": 0.05
+  }
+ },
+ "strong, 60 days": {
+  "real": {
+   "out": 942.98,
+   "out_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.005,
+   "fa": 0.0
+  },
+  "candidate": {
+   "out": 951.13,
+   "out_vs_real": [
+    8.148,
+    [
+     3.807,
+     12.421
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00223,
+   "fa": 0.012
+  },
+  "cand-taste": {
+   "out": 957.45,
+   "out_vs_real": [
+    14.471,
+    [
+     10.235,
+     19.037
+    ]
+   ],
+   "deaths_total": 0,
+   "deaths_vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "harm": 0.00224,
+   "fa": 0.014
+  }
+ }
+}

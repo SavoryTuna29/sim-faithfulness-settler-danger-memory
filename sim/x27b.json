@@ -1,0 +1,40 @@
+{
+ "Bstar": [
+  0.00823,
+  0.08,
+  0.07929
+ ],
+ "oracle": [
+  0.01078,
+  0.26333,
+  0.08349
+ ],
+ "own_only": [
+  0.008,
+  0.09667,
+  0.08171
+ ],
+ "oracle_minus_Bstar_harm": [
+  0.00255,
+  [
+   0.00228,
+   0.00282
+  ]
+ ],
+ "own_minus_Bstar_harm": [
+  -0.00023,
+  [
+   -0.00048,
+   1e-05
+  ]
+ ],
+ "oracle_minus_Bstar_yield": [
+  0.00421,
+  [
+   0.00351,
+   0.0049
+  ]
+ ],
+ "headroom_share": -0.31,
+ "note": "columns: harm/sh, deaths/world, yield/sh"
+}

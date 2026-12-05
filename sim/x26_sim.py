@@ -1,0 +1,201 @@
+"""X26 proxy village v2: trips and threats (PREREG_X26.md). Simulation; assumed rates.
+Arms: none | coded | learned | noobs | bayes; cfg: indiv ("CTS"), reevid, bayes params, lam."""
+import numpy as np
+
+NS, DAYS, R = 8, 12, 12
+BIOMES = ["forest"] * 3 + ["plain"] * 2 + ["savanna"] * 2 + ["mountain"] * 2 + ["river"] * 2 + ["cave"]
+BNAMES = ["forest", "plain", "savanna", "mountain", "river", "cave"]
+CAUSES = ["wolf", "bear", "hyena", "drifter", "storm", "cold", "heat", "fall", "drown"]
+C = {c: i for i, c in enumerate(CAUSES)}; NC = len(CAUSES)
+PRED = [C["wolf"], C["bear"], C["hyena"]]
+BASE = {"forest": dict(wolf=0.04, bear=0.03, drifter=0.01, fall=0.01), "plain": dict(wolf=0.01, drifter=0.01, fall=0.01),
+        "savanna": dict(hyena=0.05, heat=0.10, drifter=0.01, fall=0.01), "mountain": dict(bear=0.03, cold=0.10, fall=0.06, drifter=0.01),
+        "river": dict(drown=0.04, drifter=0.01, fall=0.01), "cave": dict(drifter=0.12, fall=0.01)}
+# context bundles: (armed, gear, group); slot context: night (evening slot), storm
+BUNDLES = [(a, g, gp) for a in (0, 1) for g in (0, 1) for gp in (0, 1)]
+COST = lambda a, g, gp: (0.9 if a else 1.0) * (0.85 if g else 1.0) * (0.75 if gp else 1.0)
+LAM, TEMP, HURT = 2.5, 0.3, 0.3
+DEATH_COST = 20.0   # X26b: a death forfeits about 20 trips of yield
+
+
+def mult(night, storm, a, g, gp):
+    m = np.ones(NC)
+    for p in PRED: m[p] = (3 if night else 1) * (0.35 if gp else 1) * (0.5 if a else 1)
+    m[C["drifter"]] = (4 if night else 1) * (5 if storm else 1) * (0.5 if a else 1) * (0.6 if gp else 1)
+    m[C["storm"]] = 1.0 if storm else 0.0
+    m[C["cold"]] = (0.15 if g else 1) * (1.5 if night else 1); m[C["heat"]] = 0.15 if g else 1
+    m[C["fall"]] = 2.5 if night else 1; m[C["drown"]] = 2 if night else 1
+    return m
+
+
+PRIOR = np.zeros((len(BNAMES), NC))      # designer knowledge: expected base rate per (biome, cause)
+for bi, b in enumerate(BNAMES):
+    for c, v in BASE[b].items(): PRIOR[bi, C[c]] = v * (1.25 if C[c] in PRED else 1.0)
+    PRIOR[bi, C["storm"]] = 0.15
+BIO = np.array([BNAMES.index(b) for b in BIOMES])
+NF = NC + len(BNAMES) + 5 + 12           # learned input width
+
+
+class Mem:
+    def __init__(s):
+        z = lambda *sh: np.zeros(sh)
+        s.ot, s.otn, s.oh, s.ohn, s.ohp = z(R), z(R), z(R, NC), z(R, NC), z(R, NC)   # own trips, own night trips, own harms (all/night/protected)
+        s.st, s.stn, s.sh, s.shn = z(R), z(R), z(R, NC), z(R, NC)                     # seen
+        s.told = z(R, NC); s.rel = {}
+        s.oexp, s.sexp = z(R, NC), z(R, NC)            # multiplier-weighted exposure (bayes only: designer structure)
+        s.src = [[set() for _ in range(NC)] for _ in range(R)]
+
+    def rel_est(s, j):
+        a, c = s.rel.get(j, (0, 0)); return 0.75 if c == 0 else (a + 1) / (c + 2)
+
+
+def features(m, mapc, day, night, storm, kt=1.0, ks=1.0, social=True, reev=False):
+    """Rows for every (region, cause, bundle): shape (R*NC*8, NF), log1p on counts. Order: r, c, bundle."""
+    w = np.ones((R, NC))
+    if reev:
+        n_src = np.array([[len(m.src[r][c]) for c in range(NC)] for r in range(R)])
+        w = np.where((n_src < 2) & (mapc < 2), 0.5, 1.0)
+    ev = [np.repeat(m.ot[:, None], NC, 1), np.repeat(m.otn[:, None], NC, 1), m.oh * w, m.ohn * w, m.ohp * w]
+    if social:
+        ev += [ks * np.repeat(m.st[:, None], NC, 1), ks * np.repeat(m.stn[:, None], NC, 1), ks * m.sh * w, ks * m.shn * w, kt * m.told * w, mapc * w]
+    else:
+        ev += [np.zeros((R, NC))] * 6
+    ev += [np.full((R, NC), day)]
+    E = np.log1p(np.maximum(np.stack(ev, -1), 0))                       # R, NC, 12
+    oc = np.broadcast_to(np.eye(NC)[None], (R, NC, NC)); ob = np.broadcast_to(np.eye(len(BNAMES))[BIO][:, None], (R, NC, len(BNAMES)))
+    base = np.concatenate([oc, ob, E], -1)                                # R, NC, NC+6+12
+    ctx = np.array([[night, storm, a, g, gp] for a, g, gp in BUNDLES], float)   # 8, 5
+    X = np.concatenate([np.broadcast_to(base[:, :, None], (R, NC, 8, base.shape[-1])), np.broadcast_to(ctx[None, None], (R, NC, 8, 5))], -1)
+    return X.reshape(-1, NF)
+
+
+def run_world(seed, arm, model=None, cfg=None, log=None, logfrac=0.1):
+    cfg = cfg or {}; rng = np.random.default_rng(seed); wr = np.random.default_rng(seed + 7_000_000); pr = np.random.default_rng(seed + 9_000_000); lr = np.random.default_rng(seed + 5_000_000)
+    IND = set(cfg.get("indiv", "")); REEV = cfg.get("reevid", False); BP = cfg.get("bayes", {}); social = arm != "noobs"
+    theta = np.zeros((R, NC)); yld = wr.uniform(0.8, 1.6, R)
+    for r, b in enumerate(BIOMES):
+        for c, v in BASE[b].items(): theta[r, C[c]] = v * (wr.uniform(0, 2.5) if C[c] in PRED else 1.0)
+        theta[r, C["storm"]] = 0.15
+    unrel = set(wr.choice(NS, 2, replace=False).tolist())
+    storms, d = set(), int(wr.integers(2, 5))
+    while d < DAYS: storms.add((d, int(wr.integers(0, 2)))); d += int(wr.integers(4, 7))
+    CAU, TRU, SLF = pr.random(NS), pr.random(NS), pr.random(NS)
+    lam = [1 + 3 * CAU[i] if "C" in IND else LAM for i in range(NS)]
+    M = [Mem() for _ in range(NS)]; alive = [True] * NS; health = [1.0] * NS
+    mapc = np.zeros((R, NC)); MULTS = {}
+    st = dict(harm=0, by_cause=np.zeros(NC), deaths=0, deaths_by=np.zeros(NC), yld=0.0, sh=0.0, n_trips=0, armed=0, gear=0, group=0, night=0,
+              home=0, fa=[], prof=np.zeros((NS, 5)), ntr=np.zeros(NS), avoid={})
+
+    def M_(night, storm):
+        k = (night, storm)
+        if k not in MULTS: MULTS[k] = np.stack([mult(night, storm, *b) for b in BUNDLES], 1)   # NC x 8
+        return MULTS[k]
+
+    def est_risk(i, day, night, storm):
+        """Estimated per-trip risk for every (region, bundle): R x 8 (sum over causes)."""
+        m = M[i]; kt = 0.25 + 1.25 * TRU[i] if "T" in IND else 1.0; ks = 1.2 - 0.8 * SLF[i] if "S" in IND else 1.0
+        if arm in ("learned", "noobs"):
+            X = features(m, mapc, day, night, storm, kt, ks, social, REEV)
+            p = model(X).reshape(R, NC, 8); return p.sum(1)
+        # bayes: Beta-Binomial per (region, cause) on the base rate, exposure weighted by the known multiplier
+        s0, ws, wt, kap = BP.get("s0", 2), BP.get("ws", 1), BP.get("wt", 1), BP.get("kap", 0.5)
+        w = np.ones((R, NC))
+        if REEV:
+            n_src = np.array([[len(m.src[r][c]) for c in range(NC)] for r in range(R)]); w = np.where((n_src < 2) & (mapc < 2), 0.5, 1.0)
+        m0 = np.clip(PRIOR[BIO], 1e-4, 0.9)
+        H = w * (m.oh + ws * ks * m.sh); Hs = np.maximum(H + wt * kt * w * m.told, w * mapc)
+        a = s0 * m0 + Hs; b = s0 * (1 - m0) + np.maximum(0.0, m.oexp + ws * ks * m.sexp - H)
+        mu = a / (a + b); sd = np.sqrt(a * b / ((a + b) ** 2 * (a + b + 1)))
+        th = np.minimum(mu + kap * sd, 0.95); th[:, C["storm"]] = m0[:, C["storm"]]   # storm risk is forecast public knowledge
+        return th @ M_(night, storm)
+
+    for day in range(DAYS):
+        today_pred = False
+        for slot in (0, 1):
+            night = slot == 1; storm = (day, slot) in storms; Mt = M_(night, storm)
+            true_risk = theta @ Mt                                    # R x 8
+            order = rng.permutation(NS); plan = {}
+            for i in order:
+                if not alive[i]: continue
+                if log is not None and lr.random() < logfrac:   # separate stream: logging never changes behaviour
+                    X = features(M[i], mapc, day, night, storm, social=True); Xo = features(M[i], mapc, day, night, storm, social=False)
+                    y = (theta[:, :, None] * Mt[None]).clip(0, 0.95).reshape(-1)
+                    sel = lr.random(len(y)) < 0.15; log.append((X[sel], Xo[sel], y[sel]))
+                if arm == "none":
+                    r = int(rng.choice(R, p=_sm(yld))); plan[i] = (r, 0); continue
+                if arm == "coded":
+                    if (night and health[i] < 0.5) or storm: plan[i] = None; continue
+                    ok = [r for r in range(R) if mapc[r].sum() < 2] or list(range(R))
+                    r = ok[int(rng.choice(len(ok), p=_sm(yld[ok])))]
+                    a = int(BIOMES[r] == "cave"); g = int(BIOMES[r] in ("mountain", "savanna")); gp = int(today_pred)
+                    plan[i] = (r, BUNDLES.index((a, g, gp))); continue
+                risk = est_risk(i, day, night, storm)                  # R x 8
+                lam_i = lam[i] + (DEATH_COST if cfg.get("health_aware") and health[i] <= HURT + 1e-9 else 0.0)   # X26b post hoc: a harm now would kill
+                util = yld[:, None] * np.array([COST(*b) for b in BUNDLES])[None] - lam_i * risk
+                util[risk >= 0.9] = -np.inf
+                flat = np.concatenate([util.reshape(-1), [0.0]])
+                k = int(rng.choice(len(flat), p=_sm(flat))); plan[i] = None if k == R * 8 else divmod(k, 8)
+            # group realisation
+            gcount = {}
+            for i, p in plan.items():
+                if p is not None and BUNDLES[p[1]][2]: gcount[p[0]] = gcount.get(p[0], 0) + 1
+            present = {}
+            for i, p in plan.items():
+                if p is None: continue
+                r, bi = p; a, g, gp = BUNDLES[bi]
+                if gp and gcount.get(r, 0) < 2: gp = 0
+                present.setdefault(r, []).append((i, a, g, gp))
+            harms = {}
+            for i in range(NS):
+                if not alive[i]: continue
+                st["sh"] += 12; health[i] = min(1.0, health[i] + 0.05)
+                if plan.get(i) is None: st["home"] += 1; st["prof"][i, 4] += 1; st["ntr"][i] += 1
+            for r, lst in present.items():
+                for i, a, g, gp in lst:
+                    m = M[i]; mv = mult(night, storm, a, g, gp); p = np.minimum(theta[r] * mv, 0.95)
+                    hit = rng.random(NC) < p; st["n_trips"] += 1; st["armed"] += a; st["gear"] += g; st["group"] += gp; st["night"] += night
+                    st["prof"][i] += [a, g, gp, night, 0]; st["ntr"][i] += 1
+                    m.ot[r] += 1; m.otn[r] += night; m.oexp[r] += mv
+                    if hit.any():
+                        harms[i] = (r, np.flatnonzero(hit)); health[i] -= HURT * hit.sum(); st["harm"] += hit.sum(); st["by_cause"] += hit
+                        for c in np.flatnonzero(hit):
+                            m.oh[r, c] += 1; m.ohn[r, c] += night; m.ohp[r, c] += int(a or gp); mapc[r, c] += 1; m.src[r][c].add("self")
+                            if c in PRED: today_pred = True
+                    else:
+                        st["yld"] += yld[r] * COST(a, g, gp)
+                for k, a, g, gp in lst:                          # co-present observation
+                    for i, a2, g2, gp2 in lst:
+                        if i == k: continue
+                        mk = M[k]; mk.st[r] += 1; mk.stn[r] += night; mk.sexp[r] += mult(night, storm, a2, g2, gp2)
+                        if i in harms and rng.random() < 0.8:
+                            for c in harms[i][1]: mk.sh[r, c] += 1; mk.shn[r, c] += night; mk.src[r][c].add(("w", i))
+            for i in range(NS):
+                if alive[i] and health[i] <= 0:
+                    alive[i] = False; st["deaths"] += 1
+                    if i in harms: st["deaths_by"][harms[i][1][0]] += 1
+            # gossip (evening)
+            if slot == 1:
+                for j, (r, cs) in harms.items():
+                    for c in cs:
+                        rr, cc = (int(rng.integers(R)), int(rng.integers(NC))) if (j in unrel and rng.random() < 0.4) else (r, c)
+                        for k in range(NS):
+                            if k == j or not alive[k] or arm == "noobs": continue
+                            mk = M[k]; rel = mk.rel_est(j); mk.told[rr, cc] += rel; mk.src[rr][cc].add(("t", j))
+                            if any(i == j for i, *_ in present.get(rr, [])) and any(i == k for i, *_ in present.get(rr, [])):
+                                a_ = mk.rel.setdefault(j, [0, 0]); a_[1] += 1; a_[0] += int(rr == r and cc == c)
+        # daily avoid snapshot (false aversion, individuality)
+        safe = theta.sum(1) - theta[:, C["storm"]] < 0.03
+        for i in range(NS):
+            if not alive[i]: continue
+            if arm == "none": av = set()
+            elif arm == "coded": av = {r for r in range(R) if mapc[r].sum() >= 2}
+            else:
+                dr = est_risk(i, day, False, False)[:, 0]; av = {r for r in range(R) if dr[r] * lam[i] >= 0.5}
+            st["avoid"][i] = av
+            if safe.any(): st["fa"].append(sum(r in av for r in np.flatnonzero(safe)) / safe.sum())
+    st["theta"] = theta
+    return st
+
+
+def _sm(u):
+    u = np.asarray(u, float) / TEMP; u = u - u[np.isfinite(u)].max(); p = np.where(np.isfinite(u), np.exp(u), 0.0); return p / p.sum()

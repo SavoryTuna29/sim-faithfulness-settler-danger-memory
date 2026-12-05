@@ -1,0 +1,390 @@
+{
+ "as X34, 12 days": {
+  "real": {
+   "out": 149.88,
+   "vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "vs_real_gate": [
+    3.39,
+    [
+     2.09,
+     4.74
+    ]
+   ],
+   "deaths": 38,
+   "harms_per_village": 27.0
+  },
+  "real+hurt_gate": {
+   "out": 146.48,
+   "vs_real": [
+    -3.39,
+    [
+     -4.65,
+     -2.07
+    ]
+   ],
+   "vs_real_gate": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths": 16,
+   "harms_per_village": 26.8
+  },
+  "candidate": {
+   "out": 163.27,
+   "vs_real": [
+    13.39,
+    [
+     11.44,
+     15.4
+    ]
+   ],
+   "vs_real_gate": [
+    16.78,
+    [
+     14.76,
+     18.84
+    ]
+   ],
+   "deaths": 3,
+   "harms_per_village": 14.6
+  },
+  "cand no health price": {
+   "out": 163.35,
+   "vs_real": [
+    13.47,
+    [
+     11.53,
+     15.52
+    ]
+   ],
+   "vs_real_gate": [
+    16.86,
+    [
+     14.91,
+     18.84
+    ]
+   ],
+   "deaths": 7,
+   "harms_per_village": 14.6
+  },
+  "cand wrong priors+mults": {
+   "out": 159.36,
+   "vs_real": [
+    9.49,
+    [
+     7.59,
+     11.5
+    ]
+   ],
+   "vs_real_gate": [
+    12.88,
+    [
+     11.02,
+     14.88
+    ]
+   ],
+   "deaths": 5,
+   "harms_per_village": 18.3
+  }
+ },
+ "as X34, 60 days": {
+  "real": {
+   "out": 680.36,
+   "vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "vs_real_gate": [
+    7.11,
+    [
+     -0.65,
+     14.53
+    ]
+   ],
+   "deaths": 339,
+   "harms_per_village": 120.5
+  },
+  "real+hurt_gate": {
+   "out": 673.25,
+   "vs_real": [
+    -7.11,
+    [
+     -14.78,
+     0.95
+    ]
+   ],
+   "vs_real_gate": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths": 164,
+   "harms_per_village": 123.4
+  },
+  "candidate": {
+   "out": 800.88,
+   "vs_real": [
+    120.52,
+    [
+     112.16,
+     128.78
+    ]
+   ],
+   "vs_real_gate": [
+    127.62,
+    [
+     119.89,
+     135.47
+    ]
+   ],
+   "deaths": 8,
+   "harms_per_village": 75.5
+  },
+  "cand no health price": {
+   "out": 802.54,
+   "vs_real": [
+    122.18,
+    [
+     114.18,
+     130.15
+    ]
+   ],
+   "vs_real_gate": [
+    129.29,
+    [
+     121.66,
+     136.63
+    ]
+   ],
+   "deaths": 33,
+   "harms_per_village": 75.9
+  },
+  "cand wrong priors+mults": {
+   "out": 776.72,
+   "vs_real": [
+    96.36,
+    [
+     87.44,
+     105.09
+    ]
+   ],
+   "vs_real_gate": [
+    103.46,
+    [
+     95.52,
+     111.38
+    ]
+   ],
+   "deaths": 17,
+   "harms_per_village": 85.4
+  }
+ },
+ "moderate, 12 days": {
+  "real": {
+   "out": 177.7,
+   "vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "vs_real_gate": [
+    0.12,
+    [
+     -0.09,
+     0.3
+    ]
+   ],
+   "deaths": 2,
+   "harms_per_village": 17.7
+  },
+  "real+hurt_gate": {
+   "out": 177.58,
+   "vs_real": [
+    -0.12,
+    [
+     -0.32,
+     0.09
+    ]
+   ],
+   "vs_real_gate": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths": 2,
+   "harms_per_village": 17.7
+  },
+  "candidate": {
+   "out": 179.61,
+   "vs_real": [
+    1.92,
+    [
+     0.43,
+     3.4
+    ]
+   ],
+   "vs_real_gate": [
+    2.03,
+    [
+     0.59,
+     3.51
+    ]
+   ],
+   "deaths": 1,
+   "harms_per_village": 7.9
+  },
+  "cand no health price": {
+   "out": 179.61,
+   "vs_real": [
+    1.92,
+    [
+     0.44,
+     3.41
+    ]
+   ],
+   "vs_real_gate": [
+    2.03,
+    [
+     0.5,
+     3.55
+    ]
+   ],
+   "deaths": 1,
+   "harms_per_village": 7.9
+  },
+  "cand wrong priors+mults": {
+   "out": 178.54,
+   "vs_real": [
+    0.85,
+    [
+     -0.59,
+     2.25
+    ]
+   ],
+   "vs_real_gate": [
+    0.96,
+    [
+     -0.49,
+     2.35
+    ]
+   ],
+   "deaths": 0,
+   "harms_per_village": 10.6
+  }
+ },
+ "moderate, 60 days": {
+  "real": {
+   "out": 874.34,
+   "vs_real": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "vs_real_gate": [
+    1.7,
+    [
+     -0.06,
+     3.59
+    ]
+   ],
+   "deaths": 14,
+   "harms_per_village": 86.7
+  },
+  "real+hurt_gate": {
+   "out": 872.64,
+   "vs_real": [
+    -1.7,
+    [
+     -3.48,
+     -0.01
+    ]
+   ],
+   "vs_real_gate": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "deaths": 17,
+   "harms_per_village": 86.9
+  },
+  "candidate": {
+   "out": 898.71,
+   "vs_real": [
+    24.37,
+    [
+     19.87,
+     28.87
+    ]
+   ],
+   "vs_real_gate": [
+    26.07,
+    [
+     21.37,
+     30.5
+    ]
+   ],
+   "deaths": 0,
+   "harms_per_village": 44.2
+  },
+  "cand no health price": {
+   "out": 898.07,
+   "vs_real": [
+    23.73,
+    [
+     19.29,
+     28.23
+    ]
+   ],
+   "vs_real_gate": [
+    25.44,
+    [
+     20.67,
+     29.87
+    ]
+   ],
+   "deaths": 1,
+   "harms_per_village": 44.4
+  },
+  "cand wrong priors+mults": {
+   "out": 884.61,
+   "vs_real": [
+    10.26,
+    [
+     5.81,
+     14.57
+    ]
+   ],
+   "vs_real_gate": [
+    11.97,
+    [
+     7.42,
+     16.5
+    ]
+   ],
+   "deaths": 2,
+   "harms_per_village": 54.1
+  }
+ }
+}

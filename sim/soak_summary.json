@@ -1,0 +1,6 @@
+{"_provenance": "Hand-entered from the colony mod's soak logs (not released: the mod source and its logs are not part of this repository). Counts computed from the mod's logs / the mod's logs / the mod's logs / the mod's logs by the scoring commands in notes/X33_X34_DIGEST.md. 3 settlers, mock mind, seed 1234, temporal storms 'often'.",
+ "storm_off": {"seconds": 3599, "deaths": 0, "falls": 8, "flees": 2, "ok_actions_full": 1540, "ok_actions_1145s": 815, "ok_actions_2139s": 914},
+ "storm_on_run1": {"seconds": 1145, "deaths": 0, "falls": 3, "storm_holds": 125, "ok_actions_1145s": 794},
+ "storm_on_run2": {"seconds": 2139, "deaths": 0, "falls": 2, "storm_holds": 145, "flees": 50, "flees_from_one_wolf": 49, "ok_actions_1145s": 752, "ok_actions_2139s": 1020},
+ "play_logs": {"nav_log_MB": 85, "death_records": 1, "hurt_by_fall": 14},
+ "storm_gap_days": {"rare": "25 +/- 5", "sometimes": "15 +/- 5", "often": "7.5 +/- 2.5", "veryoften": "4.5 +/- 1.5"}}
